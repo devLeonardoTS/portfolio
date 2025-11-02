@@ -1,9 +1,0 @@
-.container {
-	@apply flex flex-col min-h-screen;
-}
-
-.content {
-	@apply grow p-4;
-	@apply flex flex-col justify-center items-center gap-[32px] self-center;
-	@apply md:w-[70%] lg:w-[50%];
-}
